@@ -1,3 +1,4 @@
+<img src="https://raw.githubusercontent.com/capitani-lab/.github/main/profile/banner.svg" width="100%" alt="Capitani Lab">
 
 <div align="center">
 
